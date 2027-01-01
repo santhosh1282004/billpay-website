@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" role="img" aria-label="Bill Pay — Smart Billing. Better Business.">
+  <g transform="translate(6,6) scale(0.88)">
+    <path d="M 18 8 H 43 C 56 8 63 14.5 63 22 C 63 28.5 58 33.5 50 35 C 59 36.5 65 42.5 65 50.5 C 65 59.5 58 66 44 66 H 18 Z" fill="#008CF0"/>
+    <path d="M 34 35 H 60 C 75.5 35 85 44 85 56.5 C 85 69 75.5 78 60 78 H 50 V 94 H 34 Z" fill="#4BE6A1"/>
+    <path d="M 34 35 H 50 C 59 36.5 65 42.5 65 50.5 C 65 59.5 58 66 44 66 H 34 Z" fill="#043B6E"/>
+  </g>
+  <text x="108" y="54" font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">
+    <tspan fill="#043B6E">Bill</tspan><tspan dx="10" fill="#008CF0">Pay</tspan>
+  </text>
+  <text x="110" y="78" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#475569">Smart Billing. Better Business.</text>
+</svg>
+

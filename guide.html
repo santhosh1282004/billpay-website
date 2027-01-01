@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bill Pay Tutorial &amp; User Guide — Learn in 5 Minutes</title>
+  <meta name="description" content="Step-by-step tutorial for Bill Pay: first-time setup, creating and printing bills, unpaid dues, Google Drive backup, Gmail PDF bills, manual USB backup, and troubleshooting." />
+  <link rel="icon" type="image/svg+xml" href="static/assets/brand/billpay-favicon.svg" />
+  <link rel="apple-touch-icon" href="static/assets/brand/billpay.png" />
+  <link rel="stylesheet" href="static/css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var s = localStorage.getItem("bp-theme");
+        var d = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (s === "dark" || (!s && d)) document.documentElement.classList.add("dark");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="guide">
+  <div id="read-progress" class="read-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" data-site-header></header>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation"></nav>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Step-by-Step Help Center</span>
+        <h1>How to Use Bill Pay</h1>
+        <p>Plain-English guides to set up your shop, make bills, check daily profit, connect Google Drive backup, and fix common install warnings.</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container docs-layout">
+        <aside class="docs-sidebar" aria-label="Tutorial chapters">
+          <label class="sr-only" for="guide-search">Search tutorial chapters</label>
+          <input id="guide-search" class="input" type="search" placeholder="Search guide (backup, PDF, Tamil)..." />
+          <ul id="docs-nav" class="docs-nav">
+            <li><a class="active" href="#quick-start">1. First 5 Minutes</a></li>
+            <li><a href="#create-bill">2. Create &amp; Print a Bill</a></li>
+            <li><a href="#daily-workflows">3. Daily Close, Dues &amp; Tips</a></li>
+            <li><a href="#google-sync">4. Google Drive &amp; Gmail</a></li>
+            <li><a href="#usb-backup">5. Manual USB Backup</a></li>
+            <li><a href="#troubleshooting">6. Troubleshooting Fixes</a></li>
+          </ul>
+          <div class="dl-note-soft mt-3" style="font-size:0.82rem;">
+            New here? Start on the <a href="download.html" style="color:var(--brand-text);font-weight:700;">Download page</a>.
+          </div>
+        </aside>
+
+        <div id="docs-content" class="docs-content">
+          <article id="quick-start" class="doc-section">
+            <h2>1. First 5 Minutes with Bill Pay</h2>
+            <p class="secondary">Fresh installs start 100% clean — zero fake bills, zero sample products, and zero locked categories.</p>
+            <h3>Step 1: Open Bill Pay</h3>
+            <p class="secondary">Install Bill Pay using the <a href="download.html#install-guides" style="color:var(--brand-text);font-weight:600;">Windows, Linux, or macOS guide</a>. It opens in its own desktop window with zero internet needed.</p>
+            <h3>Step 2: Set Up Your Shop Profile</h3>
+            <ol class="doc-steps">
+              <li>Click <strong>My Shop</strong> at the bottom of the left sidebar.</li>
+              <li><em>Optional:</em> Click <strong>Upload Logo</strong> (PNG/JPG/WEBP, max 3 MB), crop it, and save. If skipped, your shop name prints cleanly instead.</li>
+              <li>Enter <strong>Shop Name</strong>, <strong>Tagline</strong>, <strong>Address</strong>, <strong>Phone</strong>, <strong>Bill Prefix</strong> (like <code>BL</code> or <code>BP</code>), and optional <strong>GST Number</strong>, then save.</li>
+            </ol>
+            <h3>Step 3: Add Your Own Types &amp; Products</h3>
+            <ol class="doc-steps">
+              <li>Open <strong>Products &amp; Types</strong> → <strong>Income &amp; Expense Types</strong> and add your own color-coded categories.</li>
+              <li>Switch back to <strong>Products &amp; Services</strong> and add items with default prices (₹). Each item gets a sequential <strong>Product ID</strong> (<code>1, 2, 3...</code>).</li>
+            </ol>
+            <h3>Step 4: Language &amp; Theme (Optional)</h3>
+            <p class="secondary">Open <strong>App Settings</strong> to switch live between <strong>English</strong>, <strong>தமிழ் (Tamil)</strong>, and <strong>हिन्दी (Hindi)</strong>, plus Light/Dark/Auto, 6 accent colors, 3 fonts, 5 text sizes, 7 spacing levels, and High Contrast Mode.</p>
+            <div class="doc-shot-pair">
+              <figure>
+                <img data-zoom loading="lazy" decoding="async" src="static/assets/screenshots/13-my-shop-and-backup.png" alt="My Shop settings and Google Cloud Backup screen" />
+                <figcaption>My Shop: logo, bill prefix, GST, and optional Google backup.</figcaption>
+              </figure>
+              <figure>
+                <img data-zoom loading="lazy" decoding="async" src="static/assets/screenshots/08-custom-types.png" alt="Custom Income and Expense types manager" />
+                <figcaption>Color-coded Income &amp; Expense types.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article id="create-bill" class="doc-section">
+            <h2>2. Create, Print &amp; Email a Customer Bill</h2>
+            <p class="secondary">Each invoice and its linked income row save together atomically — so sales are never double-counted.</p>
+            <ol class="doc-steps">
+              <li>From <strong>Income &amp; Bills</strong>, click <strong>Generate Bill</strong> (or <strong>Add Income</strong> for a quick single sale).</li>
+              <li>Enter customer name, phone, or email. New customers auto-save to the <strong>Customers</strong> directory.</li>
+              <li>Add items using the <strong>Dropdown</strong> or numeric <strong>Product ID</strong>, set quantity, and click <strong>Add to Bill</strong>.</li>
+              <li>Add any <strong>Discount (₹)</strong> or <strong>Extra / GST (₹)</strong>, pick Cash / UPI / Card / Other, check the live preview, and click <strong>Generate Bill</strong>.</li>
+              <li>In <strong>Bill Preview &amp; Export</strong>, click <strong>Print</strong>, <strong>Image (PNG)</strong>, <strong>Download PDF</strong>, or <strong>Send PDF Mail</strong>.</li>
+            </ol>
+            <div class="doc-shot-pair">
+              <figure>
+                <img data-zoom loading="lazy" decoding="async" src="static/assets/screenshots/03-create-invoice-modal.png" alt="Bill Pay Create Customer Invoice modal with live receipt preview" />
+                <figcaption>Left: form &amp; line items. Right: live thermal receipt preview.</figcaption>
+              </figure>
+              <figure>
+                <img data-zoom loading="lazy" decoding="async" src="static/assets/screenshots/16-sample-exported-bill.png" alt="Actual PNG bill exported by Bill Pay for BrightPrint Studio" />
+                <figcaption>Actual exported PNG receipt (demo shop).</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article id="daily-workflows" class="doc-section">
+            <h2>3. Daily Close, Unpaid Dues &amp; Tips</h2>
+            <ul class="check-list mt-2">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Unpaid Dues:</strong> Save credit sales as <em>Not Paid</em>. Settle them in one click inside <strong>Customers → History → Mark Paid</strong>.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Fast Product ID Entry:</strong> Type <code>1</code>, <code>2</code>, or <code>5</code> instead of scrolling the dropdown.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Hide Discontinued Items:</strong> Mark old items <em>Hidden</em> instead of deleting so history stays intact.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>30-Day Recycle Bin:</strong> Restore deleted bills, line items, and expenses anytime within 30 days.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Excel Export:</strong> Open <strong>Reports → Export Excel</strong> for a styled 3-sheet <code>.xlsx</code> workbook ready for accounting.</span></li>
+            </ul>
+          </article>
+
+          <article id="google-sync" class="doc-section">
+            <h2>4. Optional Google Drive Backup &amp; Gmail PDF Setup</h2>
+            <p class="secondary">100% optional — offline billing never needs a Google account.</p>
+            <ol class="doc-steps">
+              <li>Go to <strong>My Shop → Google &amp; Cloud Backup</strong>.</li>
+              <li>Click <strong>Sign in with Google</strong> and approve in your default browser.</li>
+              <li>Return to Bill Pay. Auto-backup and Gmail PDF sending turn on immediately.</li>
+            </ol>
+            <div class="callout">
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Gmail PDF Bills:</strong> Send PDFs from your own Gmail — no App Password required.</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Drive Backup:</strong> Saves <code>Bill Pay Backups/billpay_backup.db</code> plus 3 rolling history snapshots.</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Overwrite Guard:</strong> Pauses on empty PCs so you never overwrite a larger cloud backup by accident.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article id="usb-backup" class="doc-section">
+            <h2>5. Manual Local Backup (USB Drive — 5 Seconds)</h2>
+            <ol class="doc-steps">
+              <li>Close Bill Pay completely so pending WAL writes flush safely.</li>
+              <li>Open your data folder:
+                <ul class="mt-1" style="padding-left:18px;">
+                  <li><strong>Windows:</strong> <code>%APPDATA%\BillPay\</code></li>
+                  <li><strong>Linux:</strong> <code>~/.local/share/BillPay/</code></li>
+                  <li><strong>macOS:</strong> <code>~/Library/Application Support/BillPay/</code></li>
+                </ul>
+              </li>
+              <li>Copy <strong><code>billpay.db</code></strong> and <strong><code>uploads/</code></strong> to a USB drive or external disk.</li>
+            </ol>
+          </article>
+
+          <article id="troubleshooting" class="doc-section">
+            <h2>6. Troubleshooting Quick Fixes</h2>
+            <div class="table-wrap mt-2">
+              <table class="data-table">
+                <thead><tr><th>Problem</th><th>Quick Fix</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Windows SmartScreen warning</strong></td><td>Click <strong>More info → Run anyway</strong>. Normal until EV code signing is added.</td></tr>
+                  <tr><td><strong>Edge WebView2 missing</strong></td><td>Install <a href="https://go.microsoft.com/fwlink/p/?LinkId=2124703" target="_blank" rel="noopener noreferrer" style="color:var(--brand-text);font-weight:600;">Microsoft Edge WebView2 Runtime</a> and reopen Bill Pay.</td></tr>
+                  <tr><td><strong>macOS unverified app alert</strong></td><td>Right-click <code>BillPay.app</code> → <strong>Open → Open</strong> (or allow in System Settings → Privacy &amp; Security).</td></tr>
+                  <tr><td><strong>Linux dependency error</strong></td><td>Run <code>sudo apt install ./BillPay-Linux.deb</code> (or <code>sudo apt --fix-broken install</code>).</td></tr>
+                  <tr><td><strong>App won't open or crashed</strong></td><td>Inspect <code>crash.log</code> inside your Bill Pay data folder.</td></tr>
+                  <tr><td><strong>Printed bill margins off</strong></td><td>Turn off <strong>Headers &amp; Footers</strong>, set scale to <strong>100%</strong>, and select 58mm / 80mm / A4.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <div id="guide-empty" class="empty-state hidden">No tutorial sections match your search. Try <em>bill</em>, <em>backup</em>, <em>Tamil</em>, or <em>printer</em>.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-site-footer></footer>
+
+  <script src="static/js/config.js"></script>
+  <script src="static/js/layout.js"></script>
+  <script src="static/js/guide.js"></script>
+</body>
+</html>

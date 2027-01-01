@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bill Pay FAQ &amp; Privacy Policy — Offline Data Ownership</title>
+  <meta name="description" content="Answers to common questions about Bill Pay: offline use, older PC support, local SQLite privacy, updates, printers, languages, multi-version downloads, and optional Google permissions." />
+  <link rel="icon" type="image/svg+xml" href="static/assets/brand/billpay-favicon.svg" />
+  <link rel="apple-touch-icon" href="static/assets/brand/billpay.png" />
+  <link rel="stylesheet" href="static/css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var s = localStorage.getItem("bp-theme");
+        var d = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (s === "dark" || (!s && d)) document.documentElement.classList.add("dark");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="faq">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" data-site-header></header>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation"></nav>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Answers, Privacy &amp; Support</span>
+        <h1>FAQ &amp; Data Privacy</h1>
+        <p>Clear answers on offline billing, local SQLite storage, updates, printers, languages, multi-version downloads, and optional Google permissions.</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <label class="sr-only" for="faq-search">Search questions</label>
+        <input id="faq-search" class="input" type="search" placeholder="Search questions (offline, version, printer, Tamil, backup)..." style="max-width:520px;" />
+        <div id="faq-filters" class="filter-pills mt-2" role="group" aria-label="Filter FAQ by category"></div>
+        <div id="faq-list" class="faq-list faq-list-full mt-3"></div>
+        <div id="faq-empty" class="empty-state hidden mt-2">No matching questions found. Try clearing the search box.</div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section-tight">
+      <div class="container">
+        <div class="doc-section">
+          <span class="badge badge-free mb-2">Privacy Policy</span>
+          <h2>Your Shop Data Belongs Strictly to You</h2>
+          <p class="secondary">Bill Pay is built offline-first. This page explains how local storage and optional Google OAuth permissions work.</p>
+
+          <h3>1. Local Storage on Your PC</h3>
+          <p class="secondary">All bills, customers, products, expenses, settings, and logos stay in <code>billpay.db</code> inside your OS user-data folder. There is no central Bill Pay database and zero customer tracking.</p>
+
+          <h3>2. Optional Google Drive Backup &amp; Gmail Sending</h3>
+          <ul class="check-list mt-1">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Google sign-in is <strong>completely optional</strong>. Core billing works offline forever.</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Drive access</strong> is used strictly for your own <code>Bill Pay Backups/</code> folder and 3 rolling history copies.</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Gmail send access</strong> is used strictly when you click <strong>Send PDF Mail</strong>.</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>OAuth tokens live only on your PC. Disconnect anytime inside <strong>My Shop → Google &amp; Cloud Backup</strong>.</span></li>
+          </ul>
+
+          <h3>3. Local Network Isolation</h3>
+          <p class="secondary">The desktop app binds strictly to loopback (<code>127.0.0.1</code>) with a per-install session secret (<code>.secret_key</code>).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section-tight">
+      <div class="container grid-2">
+        <article class="card">
+          <h3>Report a Bug or Request a Feature</h3>
+          <p class="mt-1">Open an issue on GitHub and attach lines from your local <code>crash.log</code> (remove private customer names first).</p>
+          <div class="os-btn-row mt-2">
+            <a class="btn btn-primary btn-sm" href="https://github.com/santhosh1282004/xerox-app/issues" target="_blank" rel="noopener noreferrer">Open GitHub Issue</a>
+            <a class="btn btn-outline btn-sm" href="guide.html#troubleshooting">Troubleshooting Guide</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Public Support Contact</h3>
+          <p class="mt-1">Update <code>supportEmail</code> inside <code>static/data/site_data.json</code> before publishing live.</p>
+          <div class="copy-box mt-2">
+            <span id="support-email-display">REPLACE_WITH_PUBLIC_SUPPORT_EMAIL</span>
+            <button id="support-email-copy" class="copy-btn" type="button" data-copy="REPLACE_WITH_PUBLIC_SUPPORT_EMAIL">Copy</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-site-footer></footer>
+
+  <script src="static/js/config.js"></script>
+  <script src="static/js/layout.js"></script>
+  <script src="static/js/faq.js"></script>
+</body>
+</html>

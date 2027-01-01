@@ -1,0 +1,311 @@
+{
+  "product": {
+    "name": "Bill Pay",
+    "tagline": "Smart Billing. Better Business.",
+    "shortDescription": "Free, fast, lightweight, 100% offline-first desktop billing, customer ledger, expense tracking, and analytics software for retail and service shops.",
+    "version": "1.0.0",
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "repositoryUrl": "https://github.com/santhosh1282004/xerox-app",
+    "releasesPageUrl": "https://github.com/santhosh1282004/xerox-app/releases",
+    "latestReleaseUrl": "https://github.com/santhosh1282004/xerox-app/releases/latest",
+    "releasesApiUrl": "https://api.github.com/repos/santhosh1282004/xerox-app/releases?per_page=20",
+    "issuesUrl": "https://github.com/santhosh1282004/xerox-app/issues",
+    "supportEmail": "REPLACE_WITH_PUBLIC_SUPPORT_EMAIL",
+    "websiteUrl": "REPLACE_WITH_PRODUCTION_DOMAIN",
+    "pricingModel": "Free",
+    "pricingNote": "Free to download and use on your shop PC — no subscription required.",
+    "languages": [
+      { "code": "en", "label": "English", "native": "English" },
+      { "code": "ta", "label": "Tamil", "native": "தமிழ்" },
+      { "code": "hi", "label": "Hindi", "native": "हिन्दी" }
+    ]
+  },
+  "brand": {
+    "accentPresets": [
+      { "id": "blue", "name": "Blue", "hex": "#0077ff", "hover": "#005fd4", "soft": "#eff6ff", "ring": "rgba(0,119,255,0.22)", "text": "#1d4ed8", "darkText": "#7cc4ff" },
+      { "id": "emerald", "name": "Emerald", "hex": "#059669", "hover": "#047857", "soft": "#ecfdf5", "ring": "rgba(5,150,105,0.22)", "text": "#047857", "darkText": "#6ee7b7" },
+      { "id": "purple", "name": "Purple", "hex": "#8e24aa", "hover": "#741b8c", "soft": "#faf5ff", "ring": "rgba(142,36,170,0.22)", "text": "#7e22ce", "darkText": "#d8b4fe" },
+      { "id": "crimson", "name": "Crimson", "hex": "#b91c1c", "hover": "#991b1b", "soft": "#fef2f2", "ring": "rgba(185,28,28,0.22)", "text": "#991b1b", "darkText": "#fca5a5" },
+      { "id": "amber", "name": "Amber", "hex": "#b47d00", "hover": "#926400", "soft": "#fffbeb", "ring": "rgba(180,125,0,0.22)", "text": "#92400e", "darkText": "#fcd34d" },
+      { "id": "orange", "name": "Orange", "hex": "#e65100", "hover": "#c24400", "soft": "#fff7ed", "ring": "rgba(230,81,0,0.22)", "text": "#9a3412", "darkText": "#fdba74" }
+    ]
+  },
+  "platforms": [
+    {
+      "id": "windows",
+      "os": "Windows",
+      "shortLabel": "Windows 10 / 11",
+      "archLabel": "x64 Desktop",
+      "matchPatterns": ["windows", ".exe", "win64", "win32"],
+      "buttonLabel": "Download for Windows",
+      "installPath": "%LOCALAPPDATA%\\Programs\\BillPay\\",
+      "dataPath": "%APPDATA%\\BillPay\\",
+      "requirements": "Windows 10 / 11 (x64) · 4 GB RAM · Edge WebView2 Runtime",
+      "noticeTitle": "Windows SmartScreen notice",
+      "noticeBody": "If Windows shows \"Windows protected your PC\", click More info → Run anyway. This happens only because the installer is not EV code-signed yet.",
+      "extraLinkLabel": "Get Microsoft Edge WebView2 Runtime",
+      "extraLinkUrl": "https://go.microsoft.com/fwlink/p/?LinkId=2124703",
+      "installSteps": [
+        "Download BillPay-Windows-Setup.exe (per-user installer, no admin prompt).",
+        "Double-click to run the setup wizard. If SmartScreen appears, click More info → Run anyway.",
+        "Launch Bill Pay from the Desktop or Start Menu."
+      ]
+    },
+    {
+      "id": "linux",
+      "os": "Linux",
+      "shortLabel": "Ubuntu, Mint, Debian, Kali",
+      "archLabel": "Architecture: all (.deb)",
+      "matchPatterns": ["linux", ".deb", ".appimage", ".tar.gz"],
+      "buttonLabel": "Download for Linux",
+      "installPath": "/opt/billpay/",
+      "dataPath": "~/.local/share/BillPay/",
+      "requirements": "Ubuntu 22.04/24.04/26.04 · Mint 21/22 · Debian 12/13 · Kali",
+      "noticeTitle": "Use apt instead of dpkg",
+      "noticeBody": "Install using sudo apt install ./BillPay-Linux.deb so GTK3 and WebKit2GTK packages install automatically. Uninstalling with sudo apt remove billpay never deletes your shop database.",
+      "installCommand": "sudo apt update\nsudo apt install ./BillPay-Linux.deb",
+      "installSteps": [
+        "Download BillPay-Linux.deb into your Downloads folder.",
+        "Run sudo apt update && sudo apt install ./BillPay-Linux.deb in Terminal.",
+        "Open Bill Pay from your Apps menu or type billpay."
+      ]
+    },
+    {
+      "id": "macos",
+      "os": "macOS",
+      "shortLabel": "macOS (.app Bundle)",
+      "archLabel": "Zipped .app (.zip)",
+      "matchPatterns": ["macos", "darwin", ".dmg", "osx"],
+      "buttonLabel": "Download for macOS",
+      "installPath": "/Applications/BillPay.app",
+      "dataPath": "~/Library/Application Support/BillPay/",
+      "requirements": "macOS · Drag BillPay.app into Applications · Zero extra runtime",
+      "noticeTitle": "macOS Gatekeeper first launch",
+      "noticeBody": "If macOS says the developer cannot be verified, right-click BillPay.app → Open → Open (or allow it in System Settings → Privacy & Security → Open Anyway).",
+      "installSteps": [
+        "Download BillPay-macOS.zip and double-click to extract BillPay.app.",
+        "Drag BillPay.app into your Applications folder.",
+        "First time only: right-click BillPay.app → Open → Open."
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "version": "v1.0.0",
+      "name": "Initial Desktop Release",
+      "channel": "stable",
+      "latest": true,
+      "date": "2027-01-01",
+      "releaseUrl": "https://github.com/santhosh1282004/xerox-app/releases/latest",
+      "notes": [
+        "Cross-platform desktop installers for Windows (.exe), Linux (.deb), and macOS (.zip).",
+        "Clean fresh-start SQLite database (zero fake default rows or locked categories).",
+        "Optional Google Drive auto-backup (3 rolling snapshots + overwrite guard) & Gmail PDF bills.",
+        "Offline English, Tamil (தமிழ்), and Hindi (हिन्दी) language switching.",
+        "Pure-SVG charts, 52-week Yearly Activity heatmap, and 3-sheet styled Excel (.xlsx) export.",
+        "30-day separate Income & Expense Recycle Bins + crash diagnostics (crash.log)."
+      ],
+      "assets": {
+        "windows": [
+          {
+            "variant": "Setup Installer (x64)",
+            "format": ".exe",
+            "filename": "BillPay-Windows-Setup.exe",
+            "url": "https://github.com/santhosh1282004/xerox-app/releases/latest/download/BillPay-Windows-Setup.exe",
+            "size": "Release build",
+            "sha256": "REPLACE_WITH_RELEASE_SHA256",
+            "note": "Inno Setup · per-user, no admin prompt"
+          }
+        ],
+        "linux": [
+          {
+            "variant": "Debian Package (all)",
+            "format": ".deb",
+            "filename": "BillPay-Linux.deb",
+            "url": "https://github.com/santhosh1282004/xerox-app/releases/latest/download/BillPay-Linux.deb",
+            "size": "~9.4 MB",
+            "sha256": "REPLACE_WITH_RELEASE_SHA256",
+            "note": "Pure Python · Ubuntu, Mint, Debian, Kali"
+          }
+        ],
+        "macos": [
+          {
+            "variant": "App Bundle Archive",
+            "format": ".zip",
+            "filename": "BillPay-macOS.zip",
+            "url": "https://github.com/santhosh1282004/xerox-app/releases/latest/download/BillPay-macOS.zip",
+            "size": "Release build",
+            "sha256": "REPLACE_WITH_RELEASE_SHA256",
+            "note": "Extract & drag BillPay.app to Applications"
+          }
+        ]
+      }
+    }
+  ],
+  "screens": [
+    {
+      "id": "income",
+      "label": "Income & Bills",
+      "title": "Income & Bills — Daily Counter Home",
+      "summary": "See today's income, Cash/UPI/Card split, bills made today, and unpaid dues at a glance. Filter by date, amount, payment mode, status, or custom type.",
+      "light": "static/assets/screenshots/01-income-bills-light.png",
+      "dark": "static/assets/screenshots/02-income-bills-dark.png",
+      "ta": "static/assets/screenshots/14-tamil-language-mode.png",
+      "hi": "static/assets/screenshots/15-hindi-language-mode.png",
+      "alt": "Bill Pay Income and Bills dashboard showing KPI cards, filter toolbar, and sales ledger"
+    },
+    {
+      "id": "create-bill",
+      "label": "Create Invoice",
+      "title": "Multi-Item Invoice Generator",
+      "summary": "Pick items from a dropdown or type a Product ID for fast counter entry. Add discounts or GST and preview the live thermal receipt right next to the form.",
+      "light": "static/assets/screenshots/03-create-invoice-modal.png",
+      "alt": "Bill Pay multi-item invoice generator with live receipt preview"
+    },
+    {
+      "id": "bill-preview",
+      "label": "Print & PDF",
+      "title": "Bill Preview, PNG, PDF & Gmail Export",
+      "summary": "Print to thermal (58mm/80mm) or A4 printers, save a crisp PNG or PDF copy, or email the PDF straight from your own Gmail with zero App Passwords.",
+      "light": "static/assets/screenshots/04-bill-preview-modal.png",
+      "sampleExport": "static/assets/screenshots/16-sample-exported-bill.png",
+      "sampleCaption": "Actual PNG receipt exported by Bill Pay (demo shop: BrightPrint Studio).",
+      "alt": "Bill Pay receipt preview with Print, PNG, PDF, and Send PDF Mail actions"
+    },
+    {
+      "id": "expenses",
+      "label": "Expenses",
+      "title": "Shop Expenses & Cost Ledger",
+      "summary": "Log paper stock, toner, power bills, rent, and repairs with daily spend, monthly comparisons, and custom expense categories.",
+      "light": "static/assets/screenshots/05-expenses-light.png",
+      "alt": "Bill Pay Expenses tracking screen with monthly spending summary"
+    },
+    {
+      "id": "customers",
+      "label": "Customers",
+      "title": "Customers Directory & Dues",
+      "summary": "Profiles save automatically from invoices with duplicate checks. Spot repeat buyers, open visit history, settle unpaid dues in one click, and export CSV.",
+      "light": "static/assets/screenshots/06-customers-light.png",
+      "alt": "Bill Pay Customers directory showing repeat visitors and unpaid dues"
+    },
+    {
+      "id": "products",
+      "label": "Products & Types",
+      "title": "Custom Products, Services & Categories",
+      "summary": "Starts 100% clean with zero dummy rows. Create sequential Product IDs and color-coded Income & Expense types built for your shop.",
+      "light": "static/assets/screenshots/07-products-catalog.png",
+      "mainTabLabel": "Products Catalog",
+      "subTabLabel": "Custom Types",
+      "subTab": "static/assets/screenshots/08-custom-types.png",
+      "alt": "Bill Pay Products and Services catalog with auto-generated Product IDs"
+    },
+    {
+      "id": "reports",
+      "label": "Reports",
+      "title": "Pure-SVG Profit Charts & Excel Export",
+      "summary": "Track profit, spend, and revenue trends, income and expense donuts, averages, a 52-week heatmap, CSV exports, and styled 3-sheet .xlsx workbooks.",
+      "light": "static/assets/screenshots/09-reports-analysis-light.png",
+      "dark": "static/assets/screenshots/10-reports-analysis-dark.png",
+      "alt": "Bill Pay Reports dashboard with profit trend, donut charts, averages, and yearly activity heatmap"
+    },
+    {
+      "id": "recycle",
+      "label": "Recycle Bin",
+      "title": "30-Day Separate Recycle Bin",
+      "summary": "Mistakes never vanish right away. Income & Bills and Expenses keep separate trash bins with intact invoice line items and one-click restore.",
+      "light": "static/assets/screenshots/11-recycle-bin.png",
+      "alt": "Bill Pay separate Income and Expense Recycle Bin with 30-day recovery"
+    },
+    {
+      "id": "settings",
+      "label": "App Settings",
+      "title": "Themes, Accessibility & Languages",
+      "summary": "Switch Light, Neutral Dark, or Auto theme, pick 6 accent presets or custom colors, adjust fonts, 5 text sizes, 7 spacing levels, High Contrast, and EN / தமிழ் / हिन्दी.",
+      "light": "static/assets/screenshots/12-app-settings.png",
+      "alt": "Bill Pay App Settings showing fonts, text size, spacing, themes, accent colors, and languages"
+    },
+    {
+      "id": "my-shop",
+      "label": "My Shop & Backup",
+      "title": "Shop Branding & Google Cloud Backup",
+      "summary": "Upload and crop your logo, set your bill prefix and GST number, and connect Google once for Gmail PDF bills and Drive auto-backup with 3 history copies.",
+      "light": "static/assets/screenshots/13-my-shop-and-backup.png",
+      "alt": "Bill Pay My Shop branding settings and Google Cloud Backup panel"
+    }
+  ],
+  "faq": [
+    {
+      "id": "free",
+      "category": "Basics",
+      "q": "Is Bill Pay free to use?",
+      "a": "Yes. Bill Pay is completely free to download and use on your shop PC with no subscription fee or trial limit."
+    },
+    {
+      "id": "internet",
+      "category": "Basics",
+      "q": "Does Bill Pay need internet to create bills or view reports?",
+      "a": "No. Bill Pay is 100% offline-first. Making bills, printing receipts, viewing charts, searching customers, exporting Excel/CSV/PNG/PDF, and switching languages all work without internet. Internet is only needed if you choose to send PDF bills via Gmail or turn on Google Drive backup."
+    },
+    {
+      "id": "old-pc",
+      "category": "Basics",
+      "q": "Will Bill Pay run on an older shop computer?",
+      "a": "Yes. It uses a lightweight Python + SQLite backend (~30–50 MB RAM) inside a native OS window with zero Electron bloat. It runs smoothly on older hardware (such as Intel 3rd Gen Core i3, 4–8 GB RAM, and HDD)."
+    },
+    {
+      "id": "data-storage",
+      "category": "Privacy & Data",
+      "q": "Where is my shop data stored? Can anyone else see it?",
+      "a": "Your database (billpay.db) lives locally on your own PC (%APPDATA%\\BillPay on Windows, ~/.local/share/BillPay on Linux, ~/Library/Application Support/BillPay on macOS). There is no central Bill Pay server tracking your customers or sales. Optional backups go strictly to your own Google Drive."
+    },
+    {
+      "id": "updates",
+      "category": "Privacy & Data",
+      "q": "Will updating Bill Pay delete my existing bills or customers?",
+      "a": "No. Program files and shop data live in separate folders on Windows, Linux, and macOS. Upgrading, downgrading, or reinstalling Bill Pay keeps all your bills, customers, products, logo, and settings safe."
+    },
+    {
+      "id": "versions",
+      "category": "Install",
+      "q": "How do I pick an older version or another installer?",
+      "a": "Open the Download page, pick your OS, and use the Version dropdown inside any OS card. You can also filter the Release Archive below by OS or channel (Stable / Pre-release)."
+    },
+    {
+      "id": "languages",
+      "category": "Features",
+      "q": "Which languages are supported?",
+      "a": "English, Tamil (தமிழ்), and Hindi (हिन्दी) are built right in offline. Switching languages translates the UI instantly and never alters customer names, phone numbers, custom types, products, bill notes, or shop details."
+    },
+    {
+      "id": "printers",
+      "category": "Features",
+      "q": "Can I use both thermal receipt printers and A4 laser/inkjet printers?",
+      "a": "Yes. Bill Pay's print preview works with 58mm/80mm thermal printers and standard A4 laser/inkjet printers through your OS print dialog. You can also export crisp PNG images or PDFs of any bill."
+    },
+    {
+      "id": "rounding",
+      "category": "Features",
+      "q": "Does Bill Pay handle rupee and paise rounding accurately?",
+      "a": "Yes. Every amount is stored and calculated in exact integer paise (₹100.50 = 10050), eliminating floating-point rounding bugs across subtotals, discounts, GST, and reports."
+    },
+    {
+      "id": "recycle-bin",
+      "category": "Features",
+      "q": "What if I accidentally delete a bill or expense?",
+      "a": "Deleted entries move to separate Income & Bills and Expenses Recycle Bins for 30 days. Linked invoice line items stay intact, so you can inspect and restore one entry or everything at once."
+    },
+    {
+      "id": "move-pc",
+      "category": "Privacy & Data",
+      "q": "Can I move my shop data from one PC to another?",
+      "a": "Yes. Sign in with the same Google account on the new PC and click Restore to This PC, or close Bill Pay and copy billpay.db (plus uploads/) to the new PC's Bill Pay data folder."
+    },
+    {
+      "id": "smartscreen",
+      "category": "Install",
+      "q": "Why do Windows or macOS show a warning when installing?",
+      "a": "Installers are not yet signed with a paid EV code-signing certificate. On Windows SmartScreen, click More info → Run anyway. On macOS, right-click BillPay.app → Open → Open (or allow in System Settings → Privacy & Security)."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download Bill Pay — Windows, Linux &amp; macOS (All Versions)</title>
+  <meta name="description" content="Download Bill Pay free for Windows (.exe), Linux (.deb), and macOS (.zip). Pick any version and installer variant per OS, inspect SHA-256 checksums, and follow quick install guides." />
+  <link rel="icon" type="image/svg+xml" href="static/assets/brand/billpay-favicon.svg" />
+  <link rel="apple-touch-icon" href="static/assets/brand/billpay.png" />
+  <link rel="stylesheet" href="static/css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var s = localStorage.getItem("bp-theme");
+        var d = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (s === "dark" || (!s && d)) document.documentElement.classList.add("dark");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="download">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" data-site-header></header>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation"></nav>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Free · <span data-release-version>v1.0.0</span> · Multi-Version Downloads
+        </span>
+        <h1>Download Bill Pay</h1>
+        <p>Pick your OS, choose your preferred version and installer variant, and install in under two minutes. Upgrading or switching versions never deletes your shop database.</p>
+        <div id="release-status" class="status-bar">
+          <span><span class="status-dot"></span>Checking GitHub Releases for all versions...</span>
+          <a href="https://github.com/santhosh1282004/xerox-app/releases" target="_blank" rel="noopener noreferrer" style="color:var(--brand-text);font-weight:700;">View on GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured OS Hero Card (with Version & Variant dropdowns!) -->
+    <section class="section-tight">
+      <div class="container">
+        <div id="dl-os-switcher" class="dl-os-switcher" role="tablist" aria-label="Select operating system"></div>
+        <div id="dl-hero-card" class="dl-hero-card"></div>
+      </div>
+    </section>
+
+    <!-- All 3 Platforms Side-by-Side (Independent Version Picker per OS!) -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="section-head left">
+          <h2>All Platforms — Pick a Version per OS</h2>
+          <p>Each OS card lets you switch between every available release independently, verify SHA-256 hashes, and check first-launch tips.</p>
+        </div>
+        <div id="download-cards" class="dl-grid"></div>
+      </div>
+    </section>
+
+    <!-- Filterable Release Archive (Multi-version matrix!) -->
+    <section id="archive" class="section-tight">
+      <div class="container">
+        <div class="archive-toolbar">
+          <div>
+            <h2 style="font-size:1.55rem;font-weight:800;">Version History &amp; Release Archive</h2>
+            <p class="secondary" style="font-size:0.92rem;margin-top:4px;">All published GitHub Releases sync here automatically (stable &amp; beta builds).</p>
+          </div>
+          <div class="showcase-controls">
+            <div id="archive-channel-filters" class="seg-group" role="group" aria-label="Filter by channel"></div>
+            <div id="archive-os-filters" class="seg-group" role="group" aria-label="Filter by OS"></div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Version</th>
+                <th>Channel</th>
+                <th>Published</th>
+                <th>Highlights</th>
+                <th>Installers</th>
+              </tr>
+            </thead>
+            <tbody id="archive-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="dl-note-soft mt-2">
+          <strong>Want more versions listed here?</strong> Push a new git tag (like <code>v1.1.0</code> or <code>v1.2.0-beta</code>) to GitHub — Actions builds Windows, Linux, and macOS automatically and every new release appears inside all OS version dropdowns above. You can also list mirror versions manually inside <code>releases[]</code> in <code>static/data/site_data.json</code>.
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabbed Terminal Install Card -->
+    <section id="install-guides" class="section-tight">
+      <div class="container">
+        <div class="section-head left">
+          <h2>Quick Install Commands &amp; Steps</h2>
+          <p>Switch tabs below for clean copy-paste commands for your OS or running from Python source.</p>
+        </div>
+
+        <div class="terminal-card">
+          <div class="terminal-bar">
+            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div id="term-tabs" class="terminal-tabs" role="tablist" aria-label="Install guide platform"></div>
+            <button id="term-copy" class="copy-btn" type="button">Copy</button>
+          </div>
+          <div id="term-body" class="terminal-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Requirements & Safe Data Folders -->
+    <section class="section-tight">
+      <div class="container grid-2">
+        <div>
+          <h2 style="font-size:1.35rem;font-weight:800;margin-bottom:12px;">System Requirements</h2>
+          <div class="table-wrap">
+            <table class="data-table" style="min-width:0;">
+              <thead><tr><th>Spec</th><th>Minimum</th><th>Recommended</th></tr></thead>
+              <tbody>
+                <tr><td><strong>CPU</strong></td><td>Dual-core x64 (Intel 3rd Gen+)</td><td>Modern dual-core+</td></tr>
+                <tr><td><strong>RAM</strong></td><td>4 GB (~30–50 MB backend)</td><td>8 GB</td></tr>
+                <tr><td><strong>Disk</strong></td><td>250 MB free</td><td>500 MB+ free</td></tr>
+                <tr><td><strong>Display</strong></td><td>1024 × 640</td><td>1366 × 768 / 1080p</td></tr>
+                <tr><td><strong>Internet</strong></td><td><strong>Not required</strong></td><td>Only for Drive / Gmail</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <h2 style="font-size:1.35rem;font-weight:800;margin-bottom:12px;">Safe Shop Data Folders</h2>
+          <div class="table-wrap">
+            <table class="data-table" style="min-width:0;">
+              <thead><tr><th>OS</th><th>Data Path (Kept on Update)</th><th></th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>Windows</strong></td>
+                  <td><code>%APPDATA%\BillPay\</code></td>
+                  <td><button class="copy-btn" type="button" data-copy="%APPDATA%\BillPay\">Copy</button></td>
+                </tr>
+                <tr>
+                  <td><strong>Linux</strong></td>
+                  <td><code>~/.local/share/BillPay/</code></td>
+                  <td><button class="copy-btn" type="button" data-copy="~/.local/share/BillPay/">Copy</button></td>
+                </tr>
+                <tr>
+                  <td><strong>macOS</strong></td>
+                  <td><code>~/Library/Application Support/BillPay/</code></td>
+                  <td><button class="copy-btn" type="button" data-copy="~/Library/Application Support/BillPay/">Copy</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted mt-1" style="font-size:0.83rem;">Copy <code>billpay.db</code> and <code>uploads/</code> here anytime for a 5-second USB backup.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-site-footer></footer>
+
+  <script src="static/js/config.js"></script>
+  <script src="static/js/layout.js"></script>
+  <script src="static/js/download.js"></script>
+</body>
+</html>

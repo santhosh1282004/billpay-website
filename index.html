@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bill Pay — Free Offline Desktop Billing, Expense &amp; Profit Software</title>
+  <meta name="description" content="Bill Pay is free, fast, lightweight, 100% offline desktop billing, customer ledger, expense tracking, and analytics software for Windows, Linux, and macOS. Supports English, Tamil, and Hindi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bill Pay — Smart Billing. Better Business." />
+  <meta property="og:description" content="Free offline desktop billing, customer ledger, expense tracking, pure-SVG profit charts, Excel reports, and optional Google Drive backup." />
+  <meta property="og:image" content="static/assets/marketing/og-social-backdrop.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="static/assets/brand/billpay-favicon.svg" />
+  <link rel="apple-touch-icon" href="static/assets/brand/billpay.png" />
+  <link rel="stylesheet" href="static/css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var s = localStorage.getItem("bp-theme");
+        var d = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (s === "dark" || (!s && d)) document.documentElement.classList.add("dark");
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Bill Pay",
+    "operatingSystem": "Windows 10, Windows 11, Linux (Ubuntu, Mint, Debian, Kali), macOS",
+    "applicationCategory": "BusinessApplication",
+    "description": "Free offline-first desktop shop billing, customer ledger, expense tracking, and analytics software with optional Google Drive backup and Gmail PDF bill sending.",
+    "softwareVersion": "1.0.0",
+    "inLanguage": ["en", "ta", "hi"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+  }
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" data-site-header></header>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation"></nav>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Free · <span data-release-version>v1.0.0</span> · Win / Linux / macOS
+          </span>
+
+          <h1>
+            Smart Billing.<br />
+            <span class="hero-accent">Better Business.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Fast, lightweight, 100% offline desktop software for print, retail, and service shops. Create bills in seconds, track expenses and dues, view profit charts, and back up safely to your own Google Drive.
+          </p>
+
+          <div class="hero-cta-row">
+            <a id="hero-download-btn" class="btn btn-primary btn-lg" href="download.html">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span id="hero-download-label">Download Free</span>
+            </a>
+            <a class="btn btn-outline btn-lg" href="#playground">Try Live Receipt</a>
+          </div>
+
+          <div id="hero-alt-os" class="hero-alt-os">
+            <span>All platforms:</span>
+            <a href="download.html#windows">Windows (.exe)</a><span>·</span>
+            <a href="download.html#linux">Linux (.deb)</a><span>·</span>
+            <a href="download.html#macos">macOS (.zip)</a><span>·</span>
+            <a href="download.html#archive">All versions →</a>
+          </div>
+
+          <div class="trust-chips">
+            <span class="trust-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>100% Offline</span>
+            <span class="trust-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>~30–50 MB RAM</span>
+            <span class="trust-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>EN · தமிழ் · हिन्दी</span>
+            <span class="trust-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No Forced Cloud</span>
+          </div>
+        </div>
+
+        <div class="app-frame">
+          <div class="app-frame-bar">
+            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="window-title">Bill Pay — Income &amp; Bills (Demo: BrightPrint Studio)</div>
+            <span class="badge badge-free" data-release-version>v1.0.0</span>
+          </div>
+          <img class="app-frame-img hero-shot-light" data-zoom fetchpriority="high" src="static/assets/screenshots/01-income-bills-light.png" alt="Bill Pay Income and Bills dashboard in light mode" />
+          <img class="app-frame-img hero-shot-dark" data-zoom src="static/assets/screenshots/02-income-bills-dark.png" alt="Bill Pay Income and Bills dashboard in neutral dark mode" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats-band" aria-label="Software highlights">
+      <div class="container stats-grid">
+        <div class="stat-item"><div class="stat-value">Free</div><div class="stat-label">No monthly subscription</div></div>
+        <div class="stat-item"><div class="stat-value">100%</div><div class="stat-label">Offline-ready billing</div></div>
+        <div class="stat-item"><div class="stat-value">~30–50 MB</div><div class="stat-label">Python backend RAM</div></div>
+        <div class="stat-item"><div class="stat-value">3 Languages</div><div class="stat-label">English, Tamil &amp; Hindi</div></div>
+      </div>
+    </section>
+
+    <!-- Interactive 10-Screen App Tour -->
+    <section id="tour" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>See Every Screen Before You Download</h2>
+          <p>Real screenshots captured from Bill Pay using fictional demo data (<em>BrightPrint Studio</em>). Click any image to zoom.</p>
+        </div>
+
+        <div class="showcase-shell reveal">
+          <div id="tour-tabs" class="tab-strip" role="tablist" aria-label="Bill Pay screens"></div>
+          <div class="showcase-meta">
+            <div>
+              <h3 id="tour-title">Income &amp; Bills — Daily Counter Home</h3>
+              <p id="tour-summary">Loading screen details...</p>
+            </div>
+            <div id="tour-controls" class="showcase-controls"></div>
+          </div>
+
+          <div id="tour-media" class="showcase-media">
+            <div class="app-frame">
+              <div class="app-frame-bar">
+                <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div id="tour-window-title" class="window-title">Bill Pay — Income &amp; Bills</div>
+                <span class="badge badge-blue">Real App</span>
+              </div>
+              <div class="showcase-shot-scroll">
+                <img id="tour-img" class="app-frame-img" data-zoom decoding="async" src="static/assets/screenshots/01-income-bills-light.png" alt="Bill Pay Income and Bills dashboard" />
+              </div>
+            </div>
+            <div id="tour-side-card" class="sample-receipt-card hidden">
+              <img id="tour-side-img" data-zoom decoding="async" src="static/assets/screenshots/16-sample-exported-bill.png" alt="Sample PNG receipt exported by Bill Pay" />
+              <p id="tour-side-caption">Actual PNG receipt exported by Bill Pay.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Live Thermal Receipt Playground -->
+    <section id="playground" class="section-tight defer-paint">
+      <div class="container">
+        <div class="playground reveal">
+          <div>
+            <span class="badge badge-blue mb-2">Interactive Preview</span>
+            <h2 style="font-size:clamp(1.55rem,2.8vw,2.15rem);font-weight:800;">Try a Receipt With Your Shop Name</h2>
+            <p class="secondary mt-1">Type your shop name and bill prefix, then toggle sample services. Math runs in integer paise — just like Bill Pay's SQLite engine.</p>
+
+            <div class="pg-fields">
+              <div class="pg-fields-row">
+                <div>
+                  <label class="field-label" for="pg-shop">Shop Name</label>
+                  <input id="pg-shop" class="input" type="text" value="BrightPrint Studio" maxlength="40" />
+                </div>
+                <div>
+                  <label class="field-label" for="pg-prefix">Bill Prefix</label>
+                  <input id="pg-prefix" class="input mono" type="text" value="BP" maxlength="6" />
+                </div>
+              </div>
+              <div>
+                <span class="field-label">Toggle Sample Items</span>
+                <div id="pg-items" class="pg-items"></div>
+              </div>
+            </div>
+
+            <div class="hero-cta-row mt-3">
+              <a class="btn btn-primary btn-sm" href="download.html">Download Free to Make Real Bills →</a>
+              <span class="muted" style="font-size:0.82rem;">Try the color dot in the navbar too!</span>
+            </div>
+          </div>
+
+          <div class="receipt-paper" aria-live="polite">
+            <div class="receipt-head">
+              <div id="rc-shop" class="receipt-shop">BrightPrint Studio</div>
+              <div class="receipt-bill-no">TAX INVOICE: <span id="rc-no">BP-2027-0042</span></div>
+              <div style="font-size:0.72rem;color:#64748b;">Thermal / A4 / PNG / PDF / Gmail Ready</div>
+            </div>
+            <div id="rc-lines"></div>
+            <div class="receipt-line" style="color:#64748b;margin-top:6px;">
+              <span>Extra / GST (5%)</span>
+              <span id="rc-tax">₹0.00</span>
+            </div>
+            <div class="receipt-total">
+              <span>Grand Total</span>
+              <span id="rc-total">₹0.00</span>
+            </div>
+            <div class="receipt-foot">Calculated in exact integer paise · Zero rounding errors</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-Card Spotlight Bento Grid -->
+    <section id="advantages" class="section defer-paint">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Why Shop Owners Choose Bill Pay</h2>
+          <p>Simple counter speed, reliable local data, and zero subscription bloat.</p>
+        </div>
+        <div class="bento-grid">
+          <article class="card bento-card card-accent reveal" style="--accent-bar:#008cf0;--tile-bg:var(--brand-50);--tile-fg:var(--brand-text);">
+            <div class="icon-tile" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <h3>Zero Lag on Older PCs</h3>
+            <p>Runs smoothly on older hardware (even Intel 3rd Gen Core i3, 4–8 GB RAM, and HDD). No Electron bloat.</p>
+          </article>
+          <article class="card bento-card card-accent reveal" style="--accent-bar:#10b981;--tile-bg:var(--emerald-bg);--tile-fg:var(--emerald-text);">
+            <div class="icon-tile" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+            <h3>Exact Paise Accounting</h3>
+            <p>All amounts are stored as integer paise in SQLite (₹240.50 = 24050) to stop rounding errors everywhere.</p>
+          </article>
+          <article class="card bento-card card-accent reveal" style="--accent-bar:#043b6e;--tile-bg:var(--brand-50);--tile-fg:var(--brand-text);">
+            <div class="icon-tile" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></div>
+            <h3>Print, PNG, PDF &amp; Gmail</h3>
+            <p>Live receipt preview, thermal/A4 printing, PNG &amp; PDF exports, or send PDF bills via your own Gmail.</p>
+          </article>
+          <article class="card bento-card card-accent reveal" style="--accent-bar:#9333ea;--tile-bg:var(--purple-bg);--tile-fg:var(--purple-text);">
+            <div class="icon-tile" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            <h3>Profit Charts &amp; Excel</h3>
+            <p>Pure-SVG trend lines, donuts, 52-week heatmap, CSV exports, and styled 3-sheet .xlsx workbooks.</p>
+          </article>
+          <article class="card bento-card card-accent reveal" style="--accent-bar:#f59e0b;--tile-bg:var(--amber-bg);--tile-fg:var(--amber-text);">
+            <div class="icon-tile" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg></div>
+            <h3>30-Day Safe Recycle Bin</h3>
+            <p>Separate trash bins for Income &amp; Bills and Expenses keep linked line items safe for one-click restore.</p>
+          </article>
+          <article class="card bento-card card-accent reveal" style="--accent-bar:#e11d48;--tile-bg:var(--rose-bg);--tile-fg:var(--rose-text);">
+            <div class="icon-tile" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Clean Day One Control</h3>
+            <p>Zero fake sample bills. Add your own logo, prefix, types, prices, colors, font size, and language.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Spotlights -->
+    <section class="section-tight defer-paint">
+      <div class="container spotlight-stack">
+        <article class="spotlight reveal">
+          <div class="spotlight-media">
+            <img src="static/assets/marketing/offline-first-security.jpg" alt="Local SQLite database protected by frosted glass shield and padlock" loading="lazy" decoding="async" />
+          </div>
+          <div class="spotlight-copy">
+            <span class="badge badge-free">Local Privacy</span>
+            <h3>100% Offline. Your Data Stays on Your PC.</h3>
+            <p>Every bill, customer, product, and setting saves in one crash-safe SQLite file (<code>billpay.db</code>). No login wall or server outage can stop your counter.</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Bound to local loopback (<code>127.0.0.1</code>) only.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Updates never wipe saved bills, customers, or logo.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Manual USB backup takes 5 seconds.</span></li>
+            </ul>
+            <a class="btn btn-soft btn-sm mt-1" href="faq.html#privacy">Read Privacy Policy →</a>
+          </div>
+        </article>
+
+        <article class="spotlight reverse reveal">
+          <div class="spotlight-media">
+            <img src="static/assets/marketing/cloud-backup-gmail.jpg" alt="Local database syncing to cloud backup snapshots with a PDF bill envelope" loading="lazy" decoding="async" />
+          </div>
+          <div class="spotlight-copy">
+            <span class="badge badge-blue">Optional Google Sync</span>
+            <h3>Google Drive Backup &amp; Gmail PDF Bills.</h3>
+            <p>Connect Google once inside <strong>My Shop</strong> to email PDF bills from your own Gmail (no App Password) and keep automatic backups in your Drive.</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>3 rolling backup history copies preserved automatically.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Offline queue syncs once internet returns.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Overwrite guard protects larger cloud backups from empty PCs.</span></li>
+            </ul>
+            <a class="btn btn-soft btn-sm mt-1" href="guide.html#google-sync">See Setup Guide →</a>
+          </div>
+        </article>
+
+        <div class="shop-banner reveal">
+          <img src="static/assets/marketing/shop-counter-scene.jpg" alt="Bright print and stationery shop counter with desktop PC and thermal printer" loading="lazy" decoding="async" />
+          <div class="shop-banner-overlay">
+            <h3>Built for Real Shop Counters.</h3>
+            <p>Made for Xerox and print shops, stationery stores, cyber/DTP centers, and local service shops that want fast billing without bloated ERP menus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Simple Steps -->
+    <section class="section defer-paint">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Start in 3 Simple Steps</h2>
+          <p>Go from download to your first printed or PDF bill in under five minutes.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="card reveal"><span class="step-num">1</span><h3>Download &amp; Install</h3><p>Pick your OS and version on the Download page. Setup takes under two minutes.</p></article>
+          <article class="card reveal"><span class="step-num">2</span><h3>Add Shop &amp; Prices</h3><p>Set your shop name, prefix, optional logo, custom types, and product rates.</p></article>
+          <article class="card reveal"><span class="step-num">3</span><h3>Bill, Track &amp; Grow</h3><p>Make itemized bills, track dues, check profit charts, and export Excel reports.</p></article>
+        </div>
+        <div class="center mt-3"><a class="btn btn-outline" href="guide.html">Open Step-by-Step Tutorial →</a></div>
+      </div>
+    </section>
+
+    <!-- Download CTA Banner -->
+    <section class="section-tight defer-paint">
+      <div class="container">
+        <div class="download-banner reveal">
+          <div class="download-banner-copy">
+            <span class="badge badge-free">Free Download · <span data-release-version>v1.0.0</span></span>
+            <h2>Get Bill Pay on Your Shop PC</h2>
+            <p>Choose your OS and version — Windows, Linux, or macOS. No account or credit card required.</p>
+            <div class="os-btn-row">
+              <a class="btn btn-primary" data-dl-link="windows" href="download.html#windows">Windows (.exe)</a>
+              <a class="btn btn-navy" data-dl-link="linux" href="download.html#linux">Linux (.deb)</a>
+              <a class="btn btn-outline" data-dl-link="macos" href="download.html#macos">macOS (.zip)</a>
+            </div>
+            <a href="download.html#archive" style="font-size:0.88rem;font-weight:700;color:var(--brand-text);">Browse all versions, variants &amp; SHA-256 checksums →</a>
+          </div>
+          <div class="download-banner-media">
+            <img src="static/assets/marketing/cross-platform-desktop.jpg" alt="Bill Pay running across Windows, Linux, and macOS" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Preview -->
+    <section class="section defer-paint">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Quick Answers</h2>
+          <p>Short answers to the most common questions from shop owners.</p>
+        </div>
+        <div id="home-faq-list" class="faq-list"></div>
+        <div class="center mt-3"><a class="btn btn-outline" href="faq.html">View All FAQs &amp; Privacy Policy →</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-site-footer></footer>
+
+  <script src="static/js/config.js"></script>
+  <script src="static/js/layout.js"></script>
+  <script src="static/js/home.js"></script>
+</body>
+</html>
